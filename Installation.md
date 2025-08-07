@@ -1,3 +1,5 @@
+# Linux
+
 ## Requirements
 
 - Docker
@@ -30,4 +32,21 @@ As remediation, you can simply add an entry for this domain name on your `/etc/h
 
 ```bash
 127.0.0.1   pwnthemall.local
+```
+
+# Windows
+
+## Requirements
+
+- Windows Subsystem for Linux (WSL)
+- Alternatively, Git Bash (if WSL is not available)
+
+## Steps
+
+Can run the same way as Linux if executed directly in the WSL terminal.
+
+Use the provided `pta-cli.cmd` wrapper, which will automatically detect and use WSL if available, or fall back to Git Bash. 
+```shell
+pta-cli.cmd compose up -b -e prod
+pta-cli.cmd compose up -b -e dev
 ```
