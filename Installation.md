@@ -4,7 +4,7 @@
 - Docker Compose (>v2)
 - SSH client (ssh-keygen command)
 - Bash
-q
+
 NB: Currently, the only option to deploy the project is to use Docker Compose.
 
 ## Steps
