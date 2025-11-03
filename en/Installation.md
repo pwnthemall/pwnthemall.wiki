@@ -109,4 +109,3 @@ Utilisez le wrapper fourni `pta-cli.cmd`, qui détectera automatiquement WSL si 
 pta-cli.cmd compose up -b -e prod
 pta-cli.cmd compose up -b -e dev
 ```
-> > 

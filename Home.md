@@ -1,1 +1,6 @@
-Welcome to the pwnthemall wiki!
+# pwnthemall Wiki
+
+Welcome! / Bienvenue !
+
+- [English version](en/Home.md)
+- [Version française](fr/Home.md)
